@@ -199,3 +199,7 @@ This project is licensed under the **MIT License** — feel free to use it for p
 
 deployed url: https://dhanush-chanchali.github.io/Nexa-HR-/#/login
 
+
+
+
+deployment URL: https://dhanush-chanchali.github.io/Nexa-HR-/#/login
